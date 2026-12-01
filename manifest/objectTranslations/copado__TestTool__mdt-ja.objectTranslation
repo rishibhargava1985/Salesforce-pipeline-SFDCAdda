@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value><!-- Test Tool --></value>
+    </caseValues>
+    <fields>
+        <help>このツールが適用される、カンマ区切りのメタデータタイプです。空白または「*」はすべてのタイプを意味します。「プレフィックス*」がサポートされています（例：Apex*）。大文字と小文字は区別されません。</help>
+        <label><!-- Applicable Metadata Types --></label>
+        <name>copado__Applicable_Metadata_Types__c</name>
+    </fields>
+    <fields>
+        <help>チェックを入れると、Test オブジェクトまたは品質ゲートとして作成されたテストレコードは、自動的に準備完了（Ready to Run)としてマークされます。実行前に手動で設定する必要はありません。</help>
+        <label><!-- Automate Test Readiness --></label>
+        <name>copado__Automate_Test_Readiness__c</name>
+    </fields>
+    <fields>
+        <label><!-- Description --></label>
+        <name>copado__Description__c</name>
+    </fields>
+    <fields>
+        <help>QualityGateEligibility を実装するオプションの Apex クラスです。SOQL を使用してはなりません。エラーが発生した場合は、処理を続行します。</help>
+        <label><!-- Eligibility Class --></label>
+        <name>copado__Eligibility_Class__c</name>
+    </fields>
+    <fields>
+        <help>有効にすると、このテストツールは環境スキャンで使用可能になります。</help>
+        <label><!-- Environment Scan Enabled --></label>
+        <name>copado__Environment_Scan_Enabled__c</name>
+    </fields>
+    <fields>
+        <label><!-- Environment Scan Job Template --></label>
+        <name>copado__Environment_Scan_Job_Template__c</name>
+    </fields>
+    <fields>
+        <label><!-- Exclude from Validation Promotion --></label>
+        <name>copado__ExcludeFromValidationPromotion__c</name>
+    </fields>
+    <fields>
+        <help>適用対象リストから除外されるメタデータタイプをカンマ区切りで指定します。プレフィックス * がサポートされています。大文字小文字は区別されません。</help>
+        <label><!-- Excluded Metadata Types --></label>
+        <name>copado__Excluded_Metadata_Types__c</name>
+    </fields>
+    <fields>
+        <label><!-- Job Template --></label>
+        <name>copado__JobTemplate__c</name>
+    </fields>
+    <fields>
+        <help>操作認識型品質ゲートにオプトインします。チェックを外すと、ツールは常に実行されます（従来の動作）。</help>
+        <label><!-- Operation Aware --></label>
+        <name>copado__Operation_Aware__c</name>
+    </fields>
+    <fields>
+        <help>API品質ゲートルールの設定が完了しているかどうかを検証するApex クラスの名前です。この検証は、ユーザーが新しい品質ゲートルールを保存する際にトリガーされます。検証に失敗した場合、ユーザーが不足している設定を完了するまで品質ゲートルールを保存することはできません。Apex クラスは「QualityGateReadinessInterface」という名前のインターフェースを実装する必要があります。</help>
+        <label><!-- Quality Gates Readiness Logic --></label>
+        <name>copado__Quality_Gates_Readiness_Logic__c</name>
+    </fields>
+    <fields>
+        <help>このテストツールを自動で完了できず、人の操作が必要な場合にこのチェックボックスをオンにしてください。</help>
+        <label><!-- Requires Manual Interaction --></label>
+        <name>copado__Requires_Manual_Interaction__c</name>
+    </fields>
+    <fields>
+        <help>このツールに該当する変更に「追加」コミット操作が含まれる場合に、品質ゲートを実行します。「操作を認識」がチェックされている場合にのみ使用されます。</help>
+        <label><!-- Run On Add --></label>
+        <name>copado__Run_On_Add__c</name>
+    </fields>
+    <fields>
+        <help>このツールの該当する変更に「コミットの削除」操作が含まれている場合、品質ゲートを実行します。「操作を認識」にチェックが入っている場合にのみ使用されます。</help>
+        <label><!-- Run On Delete --></label>
+        <name>copado__Run_On_Delete__c</name>
+    </fields>
+    <fields>
+        <help>このツールの該当する変更に「フルコミット」操作が設定されている場合に、品質ゲートを実行します。「操作を認識」がチェックされている場合にのみ使用されます。</help>
+        <label><!-- Run On Full --></label>
+        <name>copado__Run_On_Full__c</name>
+    </fields>
+    <fields>
+        <help>このツールの対応する変更に「取得のみ」のコミット操作が含まれている場合、品質ゲートを実行します。「操作を認識」がチェックされている場合にのみ使用されます。</help>
+        <label><!-- Run On Retrieve Only --></label>
+        <name>copado__Run_On_RetrieveOnly__c</name>
+    </fields>
+    <fields>
+        <help>このツールの対応する変更に「選択的コミット」というコミット操作が含まれている場合、品質ゲートを実行します。「操作を認識」にチェックが入っている場合にのみ使用されます。</help>
+        <label><!-- Run On Selective Commit --></label>
+        <name>copado__Run_On_SelectiveCommit__c</name>
+    </fields>
+    <fields>
+        <label><!-- Test Type --></label>
+        <name>copado__TestType__c</name>
+    </fields>
+    <fields>
+        <help>API テスト設定が完了し、実行する準備ができているかどうかを検証する Apex クラスの名前。この検証は、ユーザがテストを Ready to Run としてマークしようとしたときにトリガされます。検証 に失敗した場合、ユーザーが不足している設定を完了するまで、テストは Ready To Run としてマークできません。apex クラスは、&quot;TestReadinessInterface&quot; という名前のインタフェースを継承する必要があります。</help>
+        <label><!-- Test Readiness Logic --></label>
+        <name>copado__Test_Readiness_Logic__c</name>
+    </fields>
+    <fields>
+        <help>API バンドルされているユーザーストーリーに関連するすべてのテストレコードを統一するApexクラスの名前。このApexクラスは、&quot;UserStoryBundleTestsUnifier&quot; という名前のクラスを継承する必要があります。</help>
+        <label><!-- User Story Bundle Tests Unifier Logic --></label>
+        <name>copado__UserStoryBundleTestsUnifierLogic__c</name>
+    </fields>
+</CustomObjectTranslation>
